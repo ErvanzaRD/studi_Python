@@ -23,6 +23,3 @@ while periode<=lamasimpan:
     periode+=1
     saldof=saldoakhir
 print('\n')
-
-
-  
