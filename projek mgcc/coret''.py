@@ -1,4 +1,5 @@
-print(int('2')-int('1'))
-x=('2 + 3')
-x1=x.split()
-print(x1)
+data=[1,2,3,4]
+x=0
+for i in data:
+    x+=i
+print(x)
