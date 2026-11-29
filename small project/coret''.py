@@ -1,5 +1,6 @@
-data=[1,2,3,4]
-x=0
-for i in data:
-    x+=i
-print(x)
+data={'halo':'hai',
+      'mau':'gak'}
+
+print(data['mau'])
+del data['mau']
+print(data)
